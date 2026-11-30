@@ -33,7 +33,7 @@ bash scripts/pipeline/worktree-create.sh <type> <slug>
 ```
 
 `worktree-create.sh` creates the worktree folder `<repo-name>_<type>-<slug>` (a sibling of
-the bare repo) on branch `<type>/<slug>` from `origin/main`, installs npm deps, and prints
+the bare repo) on branch `<type>/<slug>` from `origin/main`, installs the pnpm deps, and prints
 `Worktree: <absolute-path>`. Capture that absolute path as `[worktree]`.
 
 ### Step 3 — Create the task folder and README

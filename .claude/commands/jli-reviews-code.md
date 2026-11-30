@@ -20,10 +20,10 @@ Run exactly these two commands from the worktree (they are guaranteed to exist i
 
 ```bash
 rtk lint           # eslint . --fix, grouped, token-optimized
-npm run type-check # vue-tsc --build (no rtk equivalent)
+pnpm run type-check # vue-tsc --build (no rtk equivalent)
 ```
 
-Do NOT run `npm run test` — that is `/jli-runs-tests`'s job.
+Do NOT run `pnpm run test` — that is `/jli-runs-tests`'s job.
 
 Before reviewing Vue/TypeScript issues, fetch these reference pages to ground the review:
 - `https://vuejs.org/guide/essentials/reactivity-fundamentals`
@@ -54,7 +54,7 @@ Before reviewing Vue/TypeScript issues, fetch these reference pages to ground th
 ## Output contract
 
 Create `[task-folder]/review-results.md`:
-- Show the `rtk lint` and `npm run type-check` output (in fenced blocks if there are errors;
+- Show the `rtk lint` and `pnpm run type-check` output (in fenced blocks if there are errors;
   otherwise state they passed cleanly for the changed files).
 - A Checklist section: mark each item ✓, or list details per failing item.
 - No summary section.

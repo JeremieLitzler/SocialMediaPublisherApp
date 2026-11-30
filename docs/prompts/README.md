@@ -65,7 +65,7 @@ flowchart TD
     approveTechnicalSpecs -->|Rejected| stoppedAfterReview([Pipeline stopped])
     approveTechnicalSpecs -->|Approved| versioningCommitCode[Versioning agent<br />Task 4: commit source files + review-results.md]
     versioningCommitCode --> testWriterPass2[Test Writer agent (pass 2)<br />writes .spec.ts files]
-    testWriterPass2 --> testRunnerAgent[Test Runner agent<br />runs npm test + writes test-results.md]
+    testWriterPass2 --> testRunnerAgent[Test Runner agent<br />runs pnpm test + writes test-results.md]
     testRunnerAgent -->|status: failed → loop back| coderAgent
     testRunnerAgent --> versioningCommitTests[Versioning agent<br />Task 5: commit test files + push branch]
     versioningCommitTests --> approvePR{Human approves<br />PR creation?}
