@@ -25,7 +25,7 @@ Write `[task-folder]/test-results.md` using this template:
 
 ## Test Run
 
-Command: `npm test` (Vitest vX.Y.Z) from the `[worktree name]` worktree.
+Command: `pnpm test` (Vitest vX.Y.Z) from the `[worktree name]` worktree.
 
 ## Files Run
 

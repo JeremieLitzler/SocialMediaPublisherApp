@@ -158,31 +158,31 @@ Read when relevant:
 ## Development commands
 
 ```bash
-npm install              # Install dependencies
+pnpm install             # Install dependencies
 
 netlify dev              # Dev server WITH Netlify Functions (required for article fetching)
-npm run dev              # Vite only, no Functions (article fetching will fail on CORS)
+pnpm run dev             # Vite only, no Functions (article fetching will fail on CORS)
 
-npm run build            # Type-check + production build
-npm run build-only       # Vite build only (skips type-check)
-npm run preview          # Preview production build locally
+pnpm run build           # Type-check + production build
+pnpm run build-only      # Vite build only (skips type-check)
+pnpm run preview         # Preview production build locally
 
-npm run type-check       # vue-tsc type checking
-npm run lint             # ESLint with auto-fix
-npm run format           # Prettier formatting
+pnpm run type-check      # vue-tsc type checking
+pnpm run lint            # ESLint with auto-fix
+pnpm run format          # Prettier formatting
 
-npm run test             # Vitest unit tests
-npm run test:ui          # Vitest with browser UI dashboard
-npm run test:coverage    # Coverage report
+pnpm run test            # Vitest unit tests
+pnpm run test:ui         # Vitest with browser UI dashboard
+pnpm run test:coverage   # Coverage report
 ```
 
-Use `netlify dev` (not `npm run dev`) during development to enable the `/api/fetch-article` backend proxy — without it, article fetching fails on CORS.
+Use `netlify dev` (not `pnpm run dev`) during development to enable the `/api/fetch-article` backend proxy — without it, article fetching fails on CORS.
 
 ## Shell commands — use `rtk` wrappers
 
 **Always** prefix git, `gh`, build/lint, test, and file/search commands with `rtk` — never the bare equivalent. These are the commands auto-approved in `.claude/settings.local.json`; running them without `rtk` triggers a permission prompt on every call. The full command reference lives in the global `~/.claude/CLAUDE.md`.
 
-Exception: `npm run type-check` (vue-tsc) has no rtk equivalent — keep as-is.
+Exception: `pnpm run type-check` (vue-tsc) has no rtk equivalent — keep as-is.
 
 ## Agent skills
 

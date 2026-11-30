@@ -68,16 +68,17 @@ See [Vite Configuration Reference](https://vite.dev/config/).
 
 ## Project Setup
 
+Requires Node.js (version in `.node-version`) and pnpm, enabled through Corepack (it reads `packageManager` in `package.json`):
+
 ```sh
-npm install
-# Or
-npm i
+corepack enable
+pnpm install
 ```
 
 ### Compile and Hot-Reload for Development
 
 ```sh
-npm run dev
+pnpm run dev
 # Or, if using the .bashrc
 nd
 ```
@@ -85,7 +86,7 @@ nd
 ### Type-Check, Compile and Minify for Production
 
 ```sh
-npm run build
+pnpm run build
 # Or, if using the .bashrc
 nb
 ```
@@ -93,7 +94,7 @@ nb
 ### Lint with [ESLint](https://eslint.org/)
 
 ```sh
-npm run lint
+pnpm run lint
 ```
 
 ### Local Development with Netlify Functions
@@ -109,7 +110,7 @@ This runs both the Vue SPA and the Netlify Functions together. The app will be a
 **Prerequisites:**
 
 ```sh
-npm install -g netlify-cli
+pnpm add -g netlify-cli
 ```
 
 **Function endpoints:**
@@ -164,7 +165,7 @@ Releases follow [ADR-009](docs/decisions/adr-009-release-sh-pinned-script-releas
 - Run `sp-link-env`
 
 - Run `sp-db-rs` to reset and seed the database.
-- Run `npm run dev`
+- Run `pnpm run dev`
 - Navigate to Mail client (if [Yopmail](http://yopmail.com/) and load the inbox of the email you've set in the env variable `VITE_TESTING_USER_EMAIL`)
 - Open the email recieved fron Supabase and click "Confirm" link
 - Open the application and log in.

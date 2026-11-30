@@ -59,8 +59,8 @@ Read these when relevant to the task:
   - Composables: 100% (critical state management)
   - Utils: 100% (pure functions, easy to test)
   - Components: 80%+ (focus on logic, not styling)
-- Run tests before committing: `npm run test`
-- Check coverage: `npm run test:coverage`
+- Run tests before committing: `pnpm run test`
+- Check coverage: `pnpm run test:coverage`
 - All tests must pass before merging
 
 ### HTML Fixtures

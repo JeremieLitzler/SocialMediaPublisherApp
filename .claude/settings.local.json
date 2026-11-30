@@ -1,11 +1,11 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npm run test:*)",
-      "Bash(npm run build:*)",
-      "Bash(npm run lint:*)",
-      "Bash(npm run type-check:*)",
-      "Bash(npm run format:*)",
+      "Bash(pnpm run test:*)",
+      "Bash(pnpm run build:*)",
+      "Bash(pnpm run lint:*)",
+      "Bash(pnpm run type-check:*)",
+      "Bash(pnpm run format:*)",
       "Bash(gh issue:*)",
       "Bash(git:*)",
       "Bash(gh pr:*)",
@@ -13,7 +13,7 @@
       "Bash(powershell:*)",
       "Bash(git pull:*)",
       "Bash(git checkout:*)",
-      "Bash(npm run:*)",
+      "Bash(pnpm run:*)",
       "Bash(rtk git *)"
     ]
   }
